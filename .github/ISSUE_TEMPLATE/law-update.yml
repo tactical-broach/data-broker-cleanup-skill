@@ -1,0 +1,40 @@
+name: Law status update
+description: A state privacy or data broker law passed, took effect, changed or died.
+title: "[Law] "
+labels: ["law-update"]
+body:
+  - type: input
+    id: state
+    attributes:
+      label: State
+      placeholder: e.g. MA
+    validations:
+      required: true
+  - type: input
+    id: bill
+    attributes:
+      label: Bill or law
+      placeholder: e.g. S.2619 / H.5479, Massachusetts Data Privacy Act
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: What changed
+      description: Passed, signed, effective date, died, refiled. Does it give deletion or opt-out rights that cover people-search sites?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source link
+      description: Official bill page or a news report.
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date checked
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true

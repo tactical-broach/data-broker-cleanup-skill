@@ -49,4 +49,6 @@ For Massachusetts residents, [advocacy/massachusetts-letter.md](advocacy/massach
 
 ## Credits and license
 
+Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Please keep personal details out of issues and pull requests.
+
 MIT License. See [LICENSE](LICENSE), which also credits the MIT-licensed projects whose ideas this skill draws on: [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills), [mh-mansouri/data-broker-removal-skill](https://github.com/mh-mansouri/data-broker-removal-skill) and [afaro-ai/afaro](https://github.com/afaro-ai/afaro). The skill's text is original.
