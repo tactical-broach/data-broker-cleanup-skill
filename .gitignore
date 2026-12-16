@@ -1,0 +1,19 @@
+# Never commit personal data. Trackers, profiles and logs stay on your own machine.
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.ods
+*.numbers
+*tracker*
+*Tracker*
+*profile*
+*Profile*
+*refusal-log*
+*refusal_log*
+*.zip
+screenshots/
+exports/
+private/
+.env
+.DS_Store
